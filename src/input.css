@@ -1,7 +1,14 @@
 @import "tailwindcss";
 
 @theme{
-    --color-background: #0a1128;
+    --color-background: #001c55;
+    --color-primary-background: #00072d;
     --color-primary: #fefcfb;
     --color-secondary: oklch(68.5% 0.169 237.323);
+}
+
+@layer components{
+    .card{
+        @apply bg-background shadow-lg rounded-lg border-4 border-background m-5 md:m-8 lg:m-12 xl:m-10;
+    }
 }

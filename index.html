@@ -6,22 +6,41 @@
     <title>Tailwind 101</title>
     <link rel="stylesheet" href="/src/output.css">
 </head>
-<body class="bg-background font-sans">
+<body class="bg-primary-background font-sans">
+<section class="card flex flex-col lg:flex-row items-center justify-center min-h-screen md:p-5 lg:p-10 gap-5">
 
-    <h1 class="text-2xl text-center align-middle text-secondary mt-10 font-light">Hello po!</h1>
+    <article class="mt-5 hidden lg:flex justify-center items-center lg:mx-10 lg:h-80 lg:w-300">
+            <img src="/assets/IMG_20251004_160235.jpg" alt="pic" class="rounded-lg rop-shadow-xl border-4 border-secondary w-100 h-100 object-cover hover:scale-105 transition-transform duration-300">
+    </article>
 
-    <h2 class="text-primary text-center mt-5 text-4xl font-bold uppercase">Johnrey Bagunas</h2>
-    <p class="text-center text-secondary mb-5 italic">BSIT 3A / Graphic Designer / CICS Officer</p>
+    <div>
+        <h1 class="text-xl text-center align-middle text-secondary font-light pt-5 md:text-3xl lg:m-auto">Hello po!</h1>
 
-    <p class="text-white text-xl font-light leading-normal tracking-wide p-10 indent-8">bakit di mo ako <a class="underline decoration-secondary">hinabol</a> nung araw na sinabi ko sayong ayoko na at <a class="underline decoration-dashed decoration-secondary">magpahinga muna tayo?</a> bakit isang beses lang ako napagod hinayaan mo na ako? <a class="underline decoration-4 decoration-secondary">isang beses lang</a>, mahal mo pa ba ako o mahal mo ba talaga ako? mali eh, <a class="underline underline-offset-8 decoration-secondary">minahal mo ba talaga ako?</a> kasi ako oo mahal na mahal kita simula umpisa hanggang ngayon nakita na ulit kita
+        <h2 class="text-primary text-center mt-5 text-4xl font-bold uppercase md:text-5xl lg:text-6xl hover:text-secondary">Johnrey Bagunas</h2>
+        <p class="text-2 text-center text-secondary mb-5 italic md:text-xl">BSIT 3A / Graphic Designer / CICS Officer</p>
+
+        <p class="text-primary text-xl font-light leading-normal tracking-wide p-10 indent-8">Hello! I’m <a class="font-bold text-secondary">Johnrey V. Bagunas</a>, a 3rd-year <a class="font-bold text-secondary">BSIT</a> student majoring in <a class="underline decoration-secondary"> Business Analytics</a> at <a class="font-medium">Batangas State University – The National Engineering University, Balayan Campus</a>. I currently serve as the <a class="underline decoration-secondary">Business Manager</a> of the <a class="underline decoration-secondary underline-offset-3">College of Informatics and Computing Sciences (CICS) Officers</a>, where I help manage events, finances, and organizational activities.</p>
+    </div>
+    
+
+</section>
+
+
+<section class="card">
+<p class="text-primary text-xl font-light leading-normal tracking-wide p-10 indent-8">In my free time, I enjoy <a class="font-medium">watching movies, K-dramas, and anime</a>, as well as <a class="font-medium">playing online games like Mobile Legends and Call of Duty</a>. I’m passionate about technology, data-driven solutions, and continuous learning, and I aspire to apply my analytical and IT skills in real-world business settings.</p>
+</section>
+
+<section class="card">
+    <p class="text-white text-xl font-light leading-normal tracking-wide p-10 indent-8 md:text-1xl xl:text-2xl">bakit di mo ako <a class="underline decoration-secondary">hinabol</a> nung araw na sinabi ko sayong ayoko na at <a class="underline decoration-dashed decoration-secondary">magpahinga muna tayo?</a> bakit isang beses lang ako napagod hinayaan mo na ako? <a class="underline decoration-4 decoration-secondary">isang beses lang</a>, mahal mo pa ba ako o mahal mo ba talaga ako? mali eh, <a class="underline underline-offset-8 decoration-secondary">minahal mo ba talaga ako?</a> kasi ako oo mahal na mahal kita simula umpisa hanggang ngayon nakita na ulit kita
 </p>
 
-<img src="sadhamstergirl.gif" class="mx-auto mb-10 rounded-lg shadow-lg border-4 border-primary" alt="Sad">
+    <div class="flex items-center justify-center">
+        <article class="justify-center mb-5 px-5 hidden lg:block lg:mx-10">
+            <img src="/assets/wolf.jpg" alt="Sad" class="rounded-lg shadow-lg border-4 border-background">
+        </article>
+    </div>
 
-<p class="text-primary text-xl font-light leading-normal tracking-wide p-10 indent-8">Hello! I’m <a class="font-bold text-secondary">Johnrey V. Bagunas</a>, a 3rd-year <a class="font-bold text-secondary">BSIT</a> student majoring in <a class="underline decoration-secondary"> Business Analytics</a> at <a class="font-medium">Batangas State University – The National Engineering University, Balayan Campus</a>. I currently serve as the <a class="underline decoration-secondary">Business Manager</a> of the <a class="underline decoration-secondary underline-offset-3">College of Informatics and Computing Sciences (CICS) Officers</a>, where I help manage events, finances, and organizational activities.</p>
-
-<p class="text-primary text-xl font-light leading-normal tracking-wide p-10 indent-8">In my free time, I enjoy <a class="font-medium">watching movies, K-dramas, and anime</a>, as well as <a class="font-medium">playing online games like Mobile Legends and Call of Duty</a>. I’m passionate about technology, data-driven solutions, and continuous learning, and I aspire to apply my analytical and IT skills in real-world business settings.</p>
-    
+</section>
 
 
 </body>
