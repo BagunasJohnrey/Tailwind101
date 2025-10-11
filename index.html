@@ -6,11 +6,11 @@
     <title>Tailwind 101</title>
     <link rel="stylesheet" href="/src/output.css">
 </head>
-<body class="bg-primary-background font-sans">
+<body class="bg-primary-background font-sans min-h-screen">
 <section class="card flex flex-col lg:flex-row items-center justify-center min-h-screen md:p-5 lg:p-10 gap-5">
 
     <article class="mt-5 hidden lg:flex justify-center items-center lg:mx-10 lg:h-80 lg:w-300">
-            <img src="/assets/IMG_20251004_160235.jpg" alt="pic" class="rounded-lg rop-shadow-xl border-4 border-secondary w-100 h-100 object-cover hover:scale-105 transition-transform duration-300">
+            <img src="/assets/IMG_20251004_160235.jpg" alt="pic" class="rounded-xl rop-shadow-xl border-4 border-secondary w-100 h-100 object-cover hover:scale-105 transition-transform duration-300 cursor-pointer">
     </article>
 
     <div>
@@ -21,13 +21,155 @@
 
         <p class="text-primary text-xl font-light leading-normal tracking-wide p-10 indent-8">Hello! I’m <a class="font-bold text-secondary">Johnrey V. Bagunas</a>, a 3rd-year <a class="font-bold text-secondary">BSIT</a> student majoring in <a class="underline decoration-secondary"> Business Analytics</a> at <a class="font-medium">Batangas State University – The National Engineering University, Balayan Campus</a>. I currently serve as the <a class="underline decoration-secondary">Business Manager</a> of the <a class="underline decoration-secondary underline-offset-3">College of Informatics and Computing Sciences (CICS) Officers</a>, where I help manage events, finances, and organizational activities.</p>
     </div>
-    
-
 </section>
 
 
 <section class="card">
-<p class="text-primary text-xl font-light leading-normal tracking-wide p-10 indent-8">In my free time, I enjoy <a class="font-medium">watching movies, K-dramas, and anime</a>, as well as <a class="font-medium">playing online games like Mobile Legends and Call of Duty</a>. I’m passionate about technology, data-driven solutions, and continuous learning, and I aspire to apply my analytical and IT skills in real-world business settings.</p>
+<p class="text-primary text-xl font-light leading-normal tracking-wide p-10 indent-8">In my free time, I enjoy <a class="font-medium">watching movies, K-dramas, and anime</a>, as well as <a class="font-medium">playing online games like Mobile Legends, Call of Duty, Honor of Kings and Talking Stage</a>. I’m passionate about technology, data-driven solutions, and continuous learning, and I aspire to apply my analytical and IT skills in real-world business settings.</p>
+</section>
+
+<section class="card">
+    <h1 class="text-4xl font-bold text-center text-primary m-10">Education & Achievements</h1>
+    
+    <div class="my-10 mx-10">
+        <h4 class="text-xl font-semibold text-primary">Bachelor of Science in Information Technology</h4>
+        <p class="text-lg text-secondary mx-3">Batangas State University – The National Engineering University, Balayan Campus | 2021 - Present</p>
+        <ul class="list-inside list-disc mt-3 text-primary">
+            <li>Dean's List (2022 & 2023)</li>
+            <li>Top 10% of the Class in 2023</li>
+            <li>Recipient of the Batangas State University Merit Scholarship</li>
+        </ul>
+    </div>
+
+    <div class="my-10 mx-10">
+        <h4 class="subtitle">Elementary</h4>
+        <p class="text-lg text-secondary mx-3">Jose T. Unson Memorial Elementary School | 2017 - 2021</p>
+        <ul class="list-inside list-disc mt-3 text-primary mb-3">
+            <li>Graduated with Honors (Top 5% of the Class)</li>
+        </ul>
+
+        <h4 class="subtitle">High School</h4>
+        <p class="text-lg text-secondary mx-5">San Piro National High School | 2017 - 2021</p>
+        <ul class="list-inside list-disc mt-3 text-primary mb-3">
+            <li>Graduated with Honors (Top 5% of the Class)</li>
+        </ul>
+
+        <h4 class="subtitle">Senior High School</h4>
+        <p class="text-lg text-secondary mx-5">Balayan Senior High School | 2017 - 2021</p>
+        <ul class="list-inside list-disc mt-3 text-primary mb-3">
+            <li>Graduated with Hihgest Honors (Top 1% of the Class)</li>
+        </ul>
+    </div>
+
+    <div class="my-10 mx-10">
+        <h4 class="text-xl font-semibold text-primary">Extracurricular Activities</h4>
+        <ul class="list-inside list-disc mt-3 text-primary">
+            <li>Business Manager – College of Informatics and Computing Sciences (CICS), 2023-present</li>
+            <li>Member – FOCUS Club </li>
+            <li>STEP Advocate - 𝗦𝘂𝗽𝗽𝗼𝗿𝘁 𝗧𝗲𝗮𝗺 𝗳𝗼𝗿 𝗮𝗻 𝗘𝗻𝗹𝗶𝗴𝗵𝘁𝗲𝗻𝗲𝗱 𝗣𝗮𝘁𝗵 (𝗦𝗧𝗘𝗣)</li>
+        </ul>
+    </div>
+
+    <div class="my-10 mx-10">
+        <h4 class="text-xl font-semibold text-primary">Certifications & Online Courses</h4>
+        <ul class="list-inside list-disc mt-3 text-primary">
+            <li><strong>Balayan No. 20 Fanny</strong> (2023)</li>
+            <li><strong>Balayan No. 10 Alucard</strong> (2022)</li>
+            <li><strong>Siomai Rice Eater</strong> (2021)</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <article class="card grid grid-cols-1 md:grid-cols-4 md:gap-10 md:justify-center md:items-center lg:grid-cols-12 lg:gap-10 text-center gap-15 p-10 place-items-center font-bold">
+
+        <h1 class="text-4xl font-bold text-center text-primary col-span-1 md:col-span-4 lg:col-span-12">Places I want to Visit</h1>
+
+        <div class="placeCard cursor-pointer">
+            <div class="p-4 pt-1">
+                <img src="/assets/palawan.jpg">
+            </div>
+            Palawan
+        </div>
+
+        <div class="placeCard">
+            <div class="p-4 pt-1">
+                <img src="/assets/Sagada.jpg" class="rounded-xl">
+            </div>
+            Sagada
+        </div>
+
+        <div class="placeCard">
+            <div class="p-4 pt-1">
+                <img src="/assets/launion.jpg" class="rounded-xl">
+            </div>
+            La Union
+        </div>
+
+        <div class="placeCard">
+            <div class="p-4 pt-1">
+                <img src="/assets/bohol.jpg" class="rounded-xl">
+            </div>
+            Bohol
+        </div>
+
+        <div class="placeCard">
+            <div class="p-4 pt-1">
+                <img src="/assets/batanes.jpg" class="rounded-xl">
+            </div>
+            Batanes
+        </div>
+
+        <div class="placeCard">
+            <div class="p-4 pt-1">
+                <img src="/assets/bataan.jpg" class="rounded-xl">
+            </div>
+            Bataan
+        </div>
+
+        <div class="placeCard">
+            <div class="p-4 pt-1">
+                <img src="/assets/italy.jpg" class="rounded-xl">
+            </div>
+            Italy
+        </div>
+
+        <div class="placeCard">
+            <div class="p-4 pt-1">
+                <img src="/assets/`japan.jpg" class="rounded-xl">
+            </div>
+            Japan
+        </div>
+
+        <div class="placeCard">
+            <div class="p-4 pt-1">
+                <img src="/assets/korea.jpg" class="rounded-xl">
+            </div>
+            Korea
+        </div>
+
+        <div class="placeCard">
+            <div class="p-4 pt-1">
+                <img src="/assets/china.jpg" class="rounded-xl">
+            </div>
+            China
+        </div>
+
+        <div class="placeCard">
+            <div class="p-4 pt-1">
+                <img src="/assets/switzerland.jpg" class="rounded-xl">
+            </div>
+            Switzerland
+        </div>
+
+        <div class="placeCard">
+            <div class="p-4 pt-1">
+                <img src="/assets/newzealand.jpg" class="rounded-xl">
+            </div>
+            New Zealand
+        </div>        
+
+    </article>
 </section>
 
 <section class="card">
