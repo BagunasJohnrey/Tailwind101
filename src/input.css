@@ -7,18 +7,37 @@
     --color-secondary: oklch(68.5% 0.169 237.323);
 }
 
+body{
+    scroll-behavior: smooth;
+}
+
 @layer components{
+    nav{
+        @apply bg-secondary text-white shadow-lg shadow-black/50 sticky top-0 z-100;
+    }
+    .profile{
+        @apply rounded-xl drop-shadow-xl border-4 border-secondary w-100 h-100 object-cover hover:scale-105 duration-300 cursor-pointer hover:shadow-primary/50 hover:shadow-2xl transition-shadow;
+    }
     .card{
         @apply bg-background shadow-lg rounded-lg border-4 border-background m-5 md:m-8 lg:m-12 xl:m-10;
     }
     .subtitle{
         @apply text-xl font-semibold text-primary;
     }
+    .paragraph{
+        @apply text-lg text-secondary mx-5;
+    }
+    .list{
+        @apply list-inside list-disc mt-3 text-primary mb-3;
+    }
     .placeCard {
-    @apply text-2xl md:text-xl md:pb-5 font-bold text-secondary md:w-full md:h-64 lg:w-56 lg:h-72 bg-primary rounded-2xl content-center py-3 md:col-span-2 hover:shadow-primary/50 hover:shadow-2xl hover:scale-90 transition-shadow duration-300 cursor-pointer;
+    @apply text-2xl md:text-xl md:pb-67 font-bold text-secondary md:w-full md:h-64 lg:w-56 lg:h-72 bg-primary rounded-2xl content-center py-3 md:col-span-2 hover:shadow-primary/50 hover:shadow-2xl hover:scale-90 transition-shadow duration-300 cursor-pointer;
 }
     .placeCard img {
         @apply w-68 h-72 md:w-full md:h-48 lg:w-full lg:h-52 object-cover rounded-xl; /* Adjust width and height to fit your design */
+    }
+    .footerlink{
+        @apply text-primary hover:text-background mx-3;
     }
 
 }
